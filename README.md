@@ -6,9 +6,9 @@ A curated, hands-on exercise set exploring **Generative Adversarial Networks (GA
 
 This project showcases structured exercises I designed to teach and demonstrate:
 
-- Conditional GAN (CGAN)
 - Deep Convolutional GAN (DCGAN)
 - Least Squares GAN (LSGAN)
+- Conditional GAN (CGAN)
 
 All models are trained and evaluated on the **MNIST** handwritten digit dataset.
 
