@@ -1,3 +1,5 @@
+# I designed this exercise set as a teaching assistant for the course Deep Generative Models at Aalto University last year.
+
 # GAN Exercise Set – CGAN, DCGAN & LSGAN (MNIST)
 
 A curated, hands-on exercise set exploring **Generative Adversarial Networks (GANs)** through practical implementation and experimentation.
@@ -84,6 +86,3 @@ This exercise set helps develop understanding of:
 - Conditioning mechanisms
 
 ---
-
-## Project Structure
-
