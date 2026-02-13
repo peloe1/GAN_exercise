@@ -33,16 +33,11 @@ The exercises progressively build intuition about why different GAN variants beh
 
 ## Implemented Architectures
 
-### 1. Conditional GAN (CGAN)
 
-- Label-conditioned generator and discriminator
-- Embedding of class labels
-- Controlled digit generation
-- Demonstrates conditional adversarial learning
 
 ---
 
-### 2. Deep Convolutional GAN (DCGAN)
+### 1. Deep Convolutional GAN (DCGAN)
 
 - Convolutional generator and discriminator
 - Batch normalization
@@ -50,16 +45,23 @@ The exercises progressively build intuition about why different GAN variants beh
 - Stable training heuristics
 - No fully connected hidden layers
 
-Implements the architectural guidelines from the original DCGAN paper.
+Implements the architectural guidelines from the original DCGAN paper (https://arxiv.org/pdf/1511.06434).
 
 ---
 
-### 3. Least Squares GAN (LSGAN)
+### 2. Least Squares GAN (LSGAN)
 
 - Replaces BCE loss with least-squares loss
 - Reduces vanishing gradients
 - Produces smoother training dynamics
 - Often yields higher-quality samples on MNIST
+
+### 3. Conditional GAN (CGAN)
+
+- Label-conditioned generator and discriminator
+- Embedding of class labels
+- Controlled digit generation
+- Demonstrates conditional adversarial learning
 
 ---
 
