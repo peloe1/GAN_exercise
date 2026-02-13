@@ -1,4 +1,4 @@
-# I designed this exercise set as a teaching assistant for the course ''Deep Generative Models" at Aalto University last year.
+# I designed this exercise set as a teaching assistant for the course "Deep Generative Models" at Aalto University last year.
 
 # GAN Exercise Set – DCGAN, LSGAN & cGAN (MNIST)
 
